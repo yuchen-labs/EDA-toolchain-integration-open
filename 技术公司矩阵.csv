@@ -1,0 +1,20 @@
+技术公司矩阵,,,,
+技术大类,关键技术,概伦电子,鸿芯微纳,合见工软
+智能体EDA,自然语言意图理解与EDA函数调用,,,CN117094260B（UniVista Design Agent (UDA) 2.0）
+,LLM—EDA工具—提示生成器反馈闭环,,,CN118940714A（UniVista Design Agent (UDA) 2.0）
+工作流编排,图形化组件编排及预定义仿真流程,CN117744398A（SDEP）,,
+,插件化Step与Flow脚本生成,,,CN114756217B（VPS）
+,EDA脚本抽象语法树预检查,,CN117850984B（Fantaisie）,
+自动化验证,双模型自动仿真及结果比对,CN121435857A（NanoSpice、VeriSim）,,
+,设计生成后自动调用验证平台,CN121413531A（NanoDesigner SE、NanoSpice）,,
+,版图—网表—后仿真—验证一体化,CN121328421A（NanoDesigner SE、VeriSim）,,
+任务调度,标准单元库仿真任务拆分与监控,CN121326685A（NanoCell）,,
+,芯片验证回归任务依赖调度,,,CN115328639A（VPS）
+工具链集成,仿真器与优化器增量签核,,CN112560374B（HesVesPower）,
+,原理图工具与PDM系统双向同步,,,CN122240727A（UniVista Archer Schematic、UniVista EDMPro）
+闭环优化,无需用户预设的信号路径自主提取,CN115455900B（NanoCell）,,
+,失败PVT Corner反馈及预测模型迭代,CN121503361A（SDEP、ME-Pro）,,
+,基于适应度的电路参数迭代优化,CN121981033A（NanoDesigner Optimizer）,,
+,时钟树动态分组及偏斜迭代收敛,,CN121279243B（Fantaisie）,
+,时序反馈驱动的预布线RC校准,,CN121279241B（Fantaisie、ChimeTime）,
+说明,官网依据,https://www.primarius-tech.com/products/,https://www.giga-da.com/productcenter.html,https://www.univista-isg.com/site/product_detail/402；/9；/326；/19
